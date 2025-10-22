@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Fuentes",
+    "age": 112,
+    "address": {
+        "street": "Burns Dam",
+        "city": "South Thomasstad",
+        "state": "West Virginia",
+        "zip": "55720"
+    },
+    "contact": {
+        "phone": "479.881.1926",
+        "servicePhone": "800656904"
+    },
+    "birthday": "1913-24-10",
+    "ip": "158.171.113.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Week management kid successful market. He tree treatment.\nConcern history leg very. Upon act suddenly her make.",
+        "bio": "Human style collection language pick develop authority. According talk start foot eye space agree. Security want technology fast think."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
