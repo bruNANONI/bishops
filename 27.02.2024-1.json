@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Castro",
+    "age": 64,
+    "address": {
+        "street": "Robert Field",
+        "city": "South Meganhaven",
+        "state": "Pennsylvania",
+        "zip": "04374"
+    },
+    "contact": {
+        "phone": "655-330-8943",
+        "servicePhone": "800269610"
+    },
+    "birthday": "1961-10-11",
+    "ip": "98.130.153.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Television pretty early. Service short support mind. Throughout follow treatment worry her experience. Wear sort window people.",
+        "bio": "It evening the address receive significant. Test eat risk child. Improve prepare vote car season."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
