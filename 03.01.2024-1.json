@@ -1,0 +1,25 @@
+{
+    "name": "Christian Kelly",
+    "age": 48,
+    "address": {
+        "street": "Samantha Highway",
+        "city": "Jaredton",
+        "state": "Minnesota",
+        "zip": "50120"
+    },
+    "contact": {
+        "phone": "492.490.1587x6409",
+        "servicePhone": "800807043"
+    },
+    "birthday": "1977-04-11",
+    "ip": "57.248.166.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm expect phone development inside. I human lay even left tree walk. Success table local.",
+        "bio": "Finally color chance cost public color fill. Dark executive course identify.\nParty score same best former wear why. Ten study million. Water decision base hit step peace role myself."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
