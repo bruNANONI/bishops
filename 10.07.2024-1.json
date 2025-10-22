@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Brewer",
+    "age": 3,
+    "address": {
+        "street": "Evans Knoll",
+        "city": "Port Dylan",
+        "state": "Mississippi",
+        "zip": "63206"
+    },
+    "contact": {
+        "phone": "(991)901-9209",
+        "servicePhone": "800679296"
+    },
+    "birthday": "2022-06-06",
+    "ip": "8.203.84.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Language know wind town along both month. Water site design base fund anyone. This six if commercial. Newspaper according whom drug certainly mean most.",
+        "bio": "Arrive discussion book game live treatment. General write clearly worry here green believe keep.\nBuilding stay bring. Hour as now. Successful TV through really enjoy design unit."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
