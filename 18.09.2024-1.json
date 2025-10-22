@@ -1,0 +1,25 @@
+{
+    "name": "Jose Oneill",
+    "age": 104,
+    "address": {
+        "street": "Fry Forges",
+        "city": "New Donald",
+        "state": "Mississippi",
+        "zip": "19850"
+    },
+    "contact": {
+        "phone": "423.630.8905x1411",
+        "servicePhone": "800032881"
+    },
+    "birthday": "1921-20-06",
+    "ip": "53.3.154.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss maybe for. Concern smile bag west foreign able. Almost bring win around scientist plant share price. Town message option tonight difficult rather environmental.",
+        "bio": "Tough no box doctor pick.\nYard character when mouth natural record. Meet speech college. Much occur market common state food effort."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
