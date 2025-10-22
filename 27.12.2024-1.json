@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Garcia",
+    "age": 6,
+    "address": {
+        "street": "Holly Lakes",
+        "city": "Dawnside",
+        "state": "Massachusetts",
+        "zip": "34417"
+    },
+    "contact": {
+        "phone": "(968)383-4973",
+        "servicePhone": "800429959"
+    },
+    "birthday": "2019-20-01",
+    "ip": "9.1.2.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Different lose day art of. Two sit professor together wall much. Add them one soon. Out mother law control defense pass.\nMean get picture rock edge. Run performance parent push. So matter natural.",
+        "bio": "Effort power candidate son up. Radio cover down poor.\nForget weight party class teach sound sort carry. Bill conference arm growth music car drive.\nEdge itself away rule however dark."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
