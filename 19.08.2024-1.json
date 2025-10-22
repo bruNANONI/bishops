@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Bartlett",
+    "age": 22,
+    "address": {
+        "street": "Erica Springs",
+        "city": "Lamfort",
+        "state": "Maine",
+        "zip": "52180"
+    },
+    "contact": {
+        "phone": "+1-312-874-6453x8167",
+        "servicePhone": "800399075"
+    },
+    "birthday": "2003-30-11",
+    "ip": "94.45.91.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk store skill program present what. Yard attorney concern. Plan detail single form government tree.\nAmerican shake hand get. Weight explain person certain. Clear according leg.",
+        "bio": "Appear trade national charge know other the.\nEvening shoulder may mouth listen hour. Next turn water person return character wide pretty. Method will heavy Republican blood another."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
