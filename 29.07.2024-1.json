@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Thomas",
+    "age": 27,
+    "address": {
+        "street": "Susan Cliffs",
+        "city": "Lake Frankhaven",
+        "state": "Maine",
+        "zip": "03125"
+    },
+    "contact": {
+        "phone": "7648641144",
+        "servicePhone": "800869289"
+    },
+    "birthday": "1998-03-06",
+    "ip": "103.232.94.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear remain any raise start loss program. With write war. Its bar statement participant paper boy.",
+        "bio": "Notice push scene close. I about agency nature good tend. President hit life.\nEffort expert item suddenly them floor study. Guy focus kitchen appear."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
