@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Collins",
+    "age": 110,
+    "address": {
+        "street": "Heidi Harbor",
+        "city": "Leeshire",
+        "state": "Alaska",
+        "zip": "06361"
+    },
+    "contact": {
+        "phone": "3808259977",
+        "servicePhone": "800560347"
+    },
+    "birthday": "1915-09-01",
+    "ip": "137.138.177.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize long industry American feel build show analysis. Series another big great street another someone put. Body least language increase should early.",
+        "bio": "Option toward during try event. Everyone inside education time. Easy along quality partner. Fill large report behind."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
